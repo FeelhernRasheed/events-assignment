@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Events</title>
+  </head>
+  <body>
+    <!-- <p id="myParagraph">Move your mouse over this paragraph.</p> -->
+    <input type="text" id="input" />
+    <script>
+      //   let button = document.createElement("button");
+      //   button.innerText = "click me";
+      //   document.body.appendChild(button);
+      //   button.addEventListener("click", function () {
+      //     alert("button  was clicked!");
+      //   });
+      //   QUESTION 2
+      //   let count = 0;
+      //   button.addEventListener("click", function () {
+      //     count++;
+      //     console.log("Clicks: " + count);
+      //   });
+      //
+
+      // QUESTION 3
+      //   button.addEventListener("click", function () {
+      //     alert("clicked");
+      //   });
+      // QUESTION 4
+      // adds the created button element to the body of the webpage. If this line is omitted, the button is only created in JavaScript memory and is not inserted into the HTML document, so it will not be displayed on the page
+      //   QUESTION 5
+      //   let button = document.createElement("button");
+      //   button.innerText = "click me";
+      //   document.body.appendChild(button);
+      //   button.addEventListener("click", function () {
+      //     alert("You pressed the button");
+      //   });
+      //   QUESTION 6
+      //   button.addEventListener("onclick", function () {
+      //     alert("hi");
+      //   });
+      //   // The error is that "onclick" is used instead of "click". When using addEventListener(), the event name should be "click" without the on prefix.
+      // MOUSEOVER EVENT
+      // QUESTION 1
+      //   let div = document.createElement("div");
+      //   div.innerText = "hover over me";
+      //   document.body.appendChild(div);
+      //   div.addEventListener("mouse over", function () {
+      //     alert("mouse is over");
+      //   });
+      // QUESTION 2
+      //  A click event occurs specifically when the user clicks an element, for example "click".
+      // A mouse event is any event related to mouse actions, such as "mouseover", "mousemove", "mousedown", and "click".
+      // QUESTION 3
+      //   div.addEventListener("mouse over", function () {
+      //     div.style.color = "red";
+      //   });
+      //  QUESTION 4
+      //   div.addEventListener("mouseover", function () {
+      //     alert("mouse is over the div");
+      //   });
+      // When the user moves the mouse over the div, a message pops up saying “mouse is over the div”.
+      // The alert shows immediately when the mouse touches the div area.
+      // The user must close the alert to continue using the page.
+      // QUESTION 5
+      //   const paragraph = document.getElementById("myParagraph");
+
+      //   paragraph.addEventListener("mouseover", function () {
+      //     paragraph.style.backgroundColor = "yellow";
+      //   });
+      //   QUESTION 6
+      // div.addEventListener("mousehover", function () { alert("hovered");
+      // The correct event name is "mouseover"
+      // KEYDOWN EVENT
+      // QUESTION 1
+      //   let input=document.createElement("input");
+      // input.setAttribute("type","text");
+      //  document.body.appendChild(input);
+      //  input.addEventListener("keydown",function(){
+      //    alert("key is pressed");
+      // });
+      // QUESTION 2
+      //   input.addEventListener("keydown", function () {
+      //     console.log("typing...");
+      //   });
+      // If the user types three characters, the message "typing..." will be logged three times.
+      // QUESTION 3
+      // input.__________("keydown", handler);
+      // The missing method is addEventListener.
+      // This attaches the handler function to the keydown event of the input element.
+      // QUESTION 4
+      // keydown fires when a key is pressed down on the keyboard.
+
+      // keyup fires when the key is released after being pressed.
+      // QUESTION 5
+      // QUESTION 6
+      // input.setAttribute("type", "text");
+      // IT SET THE TYPE ATTRIBUTE OF THE INPUT ELEMENT TO TEXT
+      // KEYUP EVENT
+      // QUESTION 1
+      //   input.setAttribute("type", "text");
+      //   document.body.appendChild(input);
+      //   input.addEventListener("keyup", function () {
+      //     alert("key is released");
+      //   });
+      // QUESTION 2
+      //   input.addEventListener("keydown", () => console.log("down"));
+      //   input.addEventListener("keyup", () => console.log("up"));
+      // THE OUTPUT
+      // UP
+      // DOWN
+      // QUESTION 3
+      //   input.addEventListener("keyup", function () {
+      //     alert("key is released");
+      //   });
+      //  KEYUP
+      // QUESTION 4
+      // A keyup event can be used to show live search results as the user types in a search box.
+      // It is suitable because it triggers after each key is released, so the page can update the results immediately as the user types.
+      // question 5
+      //   const input = document.getElementById("input");
+
+      //   input.addEventListener("keyup", function () {
+      //     console.log("Length: " + input.value.length);
+      //   });
+      // QUESTION 6
+      //     keydown happens when the user presses a key down.
+      // keyup happens when the user releases the key.
+      // keydown fires first, then keyup comes after.
+      // SUBMIT EVENT
+      // QUESTION 1
+      let form = document.createElement("form");
+      let input = document.createElement("input");
+      input.setAttribute("type", "text");
+      form.appendChild(input);
+      document.body.appendChild(form);
+      form.addEventListener("submit", function () {
+        alert("Form Submitted");
+      });
+    //   QUESTION 2
+//     Why the page reloads: Form submission triggers the browser's default action of sending data and loading a new page.
+// Method to stop it: event.preventDefault() (or e.preventDefault()).
+// The event.preventDefault() method stops a browser from executing its default, built-in action associated with an event
+// QUESTION 3
+form.addEventListener("submit", function (e) {
+     e.preventDefault();
+     });
+    //  QUESTION 4
+    form.addEventListener("submit", function () { 
+        alert("form submitted"); 
+    });
+    // THE OUTPUT IS SUBMITTED BECAUSE THE SUBMIT EVENT IS TRIGGERED
+    // QUESTION 5
+    form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    console.log("Submitting form...");
+});
+// QUESTION 6
+const input2 = document.createElement("input");
+form.appendChild(input2);
+// By appending input2 to the form, the input becomes part of the form and its value can be submitted.
+    </script>
+  </body>
+</html>
